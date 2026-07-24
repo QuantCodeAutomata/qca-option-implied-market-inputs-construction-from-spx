@@ -1,0 +1,11 @@
+numpy>=1.26.4
+pandas>=2.2.2
+scipy>=1.14.1
+statsmodels>=0.14.2
+matplotlib>=3.9.0
+seaborn>=0.13.0
+scikit-learn>=1.5.1
+arch>=7.0
+massive
+requests
+pytest>=8.0
